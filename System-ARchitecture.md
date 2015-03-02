@@ -1,1 +1,0 @@
-![Distant Labeling Pipeline](https://www.dropbox.com/s/hqgd36ydrohlpb4/distant_label_pipeline.svg?dl=0)
